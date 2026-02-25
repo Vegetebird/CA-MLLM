@@ -1,0 +1,4 @@
+task: scannet_resize_0_6
+dataset_name: scannet_resize_0_6
+include: src/lmms_eval/tasks/scannet_resize/default_yaml
+test_split: val

@@ -1,0 +1,4 @@
+task: scannet_1frames
+dataset_name: scannet_1frames
+include: src/lmms_eval/tasks/scannet_resize/default_yaml
+test_split: val
