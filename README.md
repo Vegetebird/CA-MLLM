@@ -1,4 +1,4 @@
-<h1 align="center"> <a href="https://arxiv.org/pdf/">📷 On the Generalization Capacities of MLLMs for <br> Spatial Intelligence [ICLR 2026 Oral]</a></h1>
+<h1 align="center"> <a href="https://arxiv.org/pdf/2603.06704">📷 On the Generalization Capacities of MLLMs for <br> Spatial Intelligence [ICLR 2026 Oral]</a></h1>
 
 <p align="center">
   <img src="assets/moti.png" width="100%">
@@ -6,7 +6,7 @@
 
 This is the official implementation of the approach described in the paper of 📷 CA-MLLM:
 
-> [**📷 On the Generalization Capacities of MLLMs for Spatial Intelligence**](https://arxiv.org/pdf/),            
+> [**📷 On the Generalization Capacities of MLLMs for Spatial Intelligence**](https://arxiv.org/pdf/2603.06704),            
 > Gongjie Zhang, Wenhao Li, Quanhao Qian, Jiuniu Wang, Deli Zhao, Shijian Lu, Ran Xu             
 > *In International Conference on Learning Representations (ICLR), 2026*
 
@@ -91,7 +91,7 @@ If you find this project useful, please cite our paper:
 
 ## 🙏 Acknowledgements
 
-We thank the open-source community for their contributions. This project is built upon [Qwen2-VL](https://github.com/QwenLM/Qwen2-VL) and [UniDepth](https://github.com/lpiccinelli-eth/UniDepth). We also thank [VG-LLM](https://github.com/LaVi-Lab/VG-LLM) for releasing the codes.
+We thank the open-source community for their contributions. This project is built upon [Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL) and [UniDepth](https://github.com/lpiccinelli-eth/UniDepth). We also thank [VG-LLM](https://github.com/LaVi-Lab/VG-LLM) for releasing the codes.
 
 
 ## 🔒 Licence
